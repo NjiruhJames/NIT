@@ -1,0 +1,150 @@
+/* --- 1. Global Styles --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: #333;
+    background-color: #f4f7f6; /* Subtle professional grey */
+}
+
+/* --- 2. Navigation --- */
+nav {
+    background: #2c3e50; /* Deep charcoal blue */
+    padding: 1rem;
+    display: flex;
+    justify-content: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #3498db; /* Bright blue highlight */
+}
+
+/* --- 3. Headers & Hero Section --- */
+header {
+    background: #3498db;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* Home Page Hero (With Image) */
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('property-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* --- 4. Layout Container --- */
+.container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* --- 5. Services Page Cards --- */
+.service-card {
+    background: white;
+    border-left: 5px solid #3498db;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.service-card i {
+    font-size: 2rem;
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+/* --- 6. Contact Page Layout --- */
+.contact-section {
+    display: flex;
+    gap: 40px;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info, .contact-form { flex: 1; }
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.btn {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* --- 7. Footer --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    background: #2c3e50;
+    color: #bdc3c7;
+    margin-top: 50px;
+}
+.btn-secondary {
+    background-color: white;
+    color: #3498db;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+}
+/* Shared styling for all page headers */
+header {
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+/* Home Page Specific Image */
+#home-page header {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('home.jpg');
+}
+
+/* Services Page Specific Image */
+#services-page header {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('service.jpg');
+}
+
+/* Contact Page Specific Image */
+#contact-page header {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('contact.jpg');
+}
